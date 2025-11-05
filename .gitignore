@@ -1,0 +1,22 @@
+# Python Environment & Cache
+venv/
+__pycache__/
+*.pyc
+
+# IDE Files (Optional, but recommended)
+.vscode/
+.idea/
+
+# Data Files (JANGAN UPLOAD FILE DATA BESAR KE GITHUB!)
+# Folder yang berisi file download mentah
+00_Dataset_Mentah/ 
+# Folder hasil eksperimen (hanya menyimpan script-nya, bukan hasilnya)
+02_Data_Hasil_Eksperimen/
+
+# Logika Tambahan: Hanya simpan folder input yang terkurasi,
+# bukan seluruh file hasil kompilasi.
+
+# Hasil Visualisasi Matplotlib (jika ada)
+*.png
+*.jpg
+*.jpeg
